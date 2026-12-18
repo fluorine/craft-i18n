@@ -1131,6 +1131,7 @@
 	Largest Only	Csak a szélesebb oldal
 	Lasso Select	Lasszós kijelölés
 	Last Column	Utolsó oszlop
+	Last Modified	Utolsó módosítás
 	Last Name	Vezetéknév
 	Last Record	Utolsó rekord
 	Last, First; Last, First	Vezetéknév, Utónév; Vezetéknév, Utónév
@@ -2599,6 +2600,11 @@
 @msg	a diagram holds at most {MAX_ITEMS} items	egy diagram legfeljebb {MAX_ITEMS} elemet tartalmazhat
 @msg	unknown decorative text style `{id}`	ismeretlen díszítő szövegstílus: `{id}`
 	select a shape or decorative text first	először jelöljön ki egy alakzatot vagy díszítő szöveget
+
+@id	age.nowShort	épp most
+@plural	{n} h ago|{n} h ago	{n} órája|{n} órája
+@plural	{n} min ago|{n} min ago	{n} perce|{n} perce
+
 	Some parts of this document could not be read and will be missing from the saved file.	Ennek a dokumentumnak egyes részeit nem sikerült beolvasni, ezért hiányozni fognak a mentett fájlból.
 	Save Anyway	Mentés mindenképpen
 	The document changed while this confirmation was open. Save canceled.	A dokumentum megváltozott, amíg ez a megerősítés nyitva volt. A mentés megszakítva.

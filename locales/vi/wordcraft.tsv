@@ -1164,6 +1164,7 @@
 	Last	Cuối
 	Last Column	Cột cuối cùng
 	Last commit	Lần commit cuối cùng
+	Last Modified	Sửa đổi lần cuối
 	Last Name	Họ
 	Last Record	Bản ghi cuối cùng
 	Last, First; Last, First	Họ, Tên; Họ, Tên
@@ -2672,6 +2673,11 @@ template	Letter	Thư
 @msg	a diagram holds at most {MAX_ITEMS} items	một sơ đồ chứa tối đa {MAX_ITEMS} mục
 @msg	unknown decorative text style `{id}`	kiểu chữ trang trí không xác định `{id}`
 	select a shape or decorative text first	hãy chọn một hình hoặc chữ trang trí trước
+
+@id	age.nowShort	vừa xong
+@plural	{n} h ago|{n} h ago	{n} giờ trước
+@plural	{n} min ago|{n} min ago	{n} phút trước
+
 	Some parts of this document could not be read and will be missing from the saved file.	Một số phần của tài liệu này không đọc được và sẽ bị thiếu trong tệp đã lưu.
 	Save Anyway	Vẫn lưu
 	The document changed while this confirmation was open. Save canceled.	Tài liệu đã thay đổi khi hộp xác nhận này đang mở. Đã hủy lưu.

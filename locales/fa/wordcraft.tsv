@@ -1110,6 +1110,7 @@ numerals	Hindi	هندی
 	Largest Only	فقط بزرگ‌ترین
 	Lasso Select	انتخاب کمندی
 	Last Column	ستون آخر
+	Last Modified	آخرین تغییر
 	Last Name	نام خانوادگی
 	Last Record	رکورد آخر
 	Last, First; Last, First	خانوادگی، نام؛ خانوادگی، نام
@@ -2534,6 +2535,11 @@ preview	Title	عنوان
 	Uruguay	اروگوئه
 	Venezuela	ونزوئلا
 	South Africa	آفریقای جنوبی
+
+@id	age.nowShort	همین حالا
+@plural	{n} h ago|{n} h ago	{n} ساعت پیش|{n} ساعت پیش
+@plural	{n} min ago|{n} min ago	{n} دقیقه پیش|{n} دقیقه پیش
+
 	Some parts of this document could not be read and will be missing from the saved file.	بعضی از بخش‌های این سند خوانده نشد و در فایل ذخیره‌شده وجود نخواهد داشت.
 	Save Anyway	در هر صورت ذخیره شود
 	The document changed while this confirmation was open. Save canceled.	سند در حین باز بودن این تأیید تغییر کرد. ذخیره لغو شد.

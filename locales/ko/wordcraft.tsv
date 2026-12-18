@@ -1095,6 +1095,7 @@
 	Largest Only	공간이 넓은 쪽만
 	Lasso Select	올가미 선택
 	Last Column	마지막 열
+	Last Modified	최종 수정
 	Last Name	성
 	Last Record	마지막 레코드
 	Last, First; Last, First	성, 이름; 성, 이름
@@ -2597,6 +2598,11 @@ preview	Title	제목
 @msg	a diagram holds at most {MAX_ITEMS} items	다이어그램에는 최대 {MAX_ITEMS}개의 항목을 넣을 수 있습니다
 @msg	unknown decorative text style `{id}`	알 수 없는 장식 텍스트 스타일 `{id}`
 	select a shape or decorative text first	먼저 도형이나 장식 텍스트를 선택하세요
+
+@id	age.nowShort	방금
+@plural	{n} h ago|{n} h ago	{n}시간 전
+@plural	{n} min ago|{n} min ago	{n}분 전
+
 	Some parts of this document could not be read and will be missing from the saved file.	이 문서의 일부를 읽을 수 없어 저장된 파일에서 빠집니다.
 	Save Anyway	그래도 저장
 	The document changed while this confirmation was open. Save canceled.	이 확인 창이 열려 있는 동안 문서가 변경되었습니다. 저장이 취소되었습니다.

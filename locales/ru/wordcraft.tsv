@@ -1128,6 +1128,7 @@
 	Largest Only	Только по большей стороне
 	Lasso Select	Лассо
 	Last Column	Последний столбец
+	Last Modified	Дата изменения
 	Last Name	Фамилия
 	Last Record	Последняя запись
 	Last, First; Last, First	Фамилия, Имя; Фамилия, Имя
@@ -2603,6 +2604,11 @@ preview	Title	Пример
 @msg	a diagram holds at most {MAX_ITEMS} items	схема может содержать не более {MAX_ITEMS} элементов
 @msg	unknown decorative text style `{id}`	неизвестный стиль декоративного текста `{id}`
 	select a shape or decorative text first	сначала выберите фигуру или декоративный текст
+
+@id	age.nowShort	только что
+@plural	{n} h ago|{n} h ago	{n} ч назад|{n} ч назад|{n} ч назад
+@plural	{n} min ago|{n} min ago	{n} мин назад|{n} мин назад|{n} мин назад
+
 	Some parts of this document could not be read and will be missing from the saved file.	Некоторые части этого документа не удалось прочитать, и они будут отсутствовать в сохранённом файле.
 	Save Anyway	Всё равно сохранить
 	The document changed while this confirmation was open. Save canceled.	Документ изменился, пока было открыто это подтверждение. Сохранение отменено.

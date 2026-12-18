@@ -1232,6 +1232,7 @@ numerals	Hindi	Hindi
 	Largest Only	Tikai lielākais
 	Lasso Select	Laso atlase
 	Last Column	Pēdējā kolonna
+	Last Modified	Pēdējās izmaiņas
 	Last Name	Uzvārds
 	Last Record	Pēdējais ieraksts
 	Last, First; Last, First	Uzvārds, vārds; uzvārds, vārds
@@ -2686,6 +2687,11 @@ preview	Title	Virsraksts
 	✓ None	✓ Nav
 	➕ New comment	➕ Jauns komentārs
 	📂  Browse…	📂  Pārlūkot…
+
+@id	age.nowShort	tikko
+@plural	{n} h ago|{n} h ago	pirms {n} st.|pirms {n} st.|pirms {n} st.
+@plural	{n} min ago|{n} min ago	pirms {n} min|pirms {n} min|pirms {n} min
+
 	Some parts of this document could not be read and will be missing from the saved file.	Daļu no šī dokumenta nevarēja nolasīt, un tās trūks saglabātajā failā.
 	Save Anyway	Saglabāt tomēr
 	The document changed while this confirmation was open. Save canceled.	Dokuments mainījās, kamēr šis apstiprinājums bija atvērts. Saglabāšana atcelta.

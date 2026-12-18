@@ -1149,6 +1149,7 @@ numerals	Hindi	Hindi
 	Largest Only	Samo najveće
 	Lasso Select	Odabir lasom
 	Last Column	Posljednja kolona
+	Last Modified	Posljednja izmjena
 	Last Name	Prezime
 	Last Record	Posljednji zapis
 	Last, First; Last, First	Prezime, Ime; Prezime, Ime
@@ -2644,6 +2645,11 @@ preview	Title	Naslov
 	Uruguay	Urugvaj
 	Venezuela	Venecuela
 	South Africa	Južnoafrička Republika
+
+@id	age.nowShort	upravo sada
+@plural	{n} h ago|{n} h ago	prije {n} h|prije {n} h|prije {n} h
+@plural	{n} min ago|{n} min ago	prije {n} min|prije {n} min|prije {n} min
+
 	Some parts of this document could not be read and will be missing from the saved file.	Neki dijelovi ovog dokumenta nisu mogli biti pročitani i nedostajat će u sačuvanoj datoteci.
 	Save Anyway	Ipak sačuvaj
 	The document changed while this confirmation was open. Save canceled.	Dokument je promijenjen dok je ova potvrda bila otvorena. Čuvanje je otkazano.

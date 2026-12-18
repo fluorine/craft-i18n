@@ -1365,6 +1365,7 @@ numerals	Hindi	ჰინდი
 	Last	ბოლო
 	Last Column	ბოლო სვეტი
 	Last commit	ბოლო კომიტი
+	Last Modified	ბოლო ცვლილება
 	Last Name	გვარი
 	Last Record	ბოლო ჩანაწერი
 	Last, First; Last, First	გვარი, სახელი; გვარი, სახელი
@@ -3171,6 +3172,11 @@ spacing	Open	ფართო
 	Change to:	ჩანაცვლება:
 	Ignore Once	ერთხელ გამოტოვება
 	{language} ({region})	{language} ({region})
+
+@id	age.nowShort	ახლახან
+@plural	{n} h ago|{n} h ago	{n} საათის წინ|{n} საათის წინ
+@plural	{n} min ago|{n} min ago	{n} წუთის წინ|{n} წუთის წინ
+
 	Some parts of this document could not be read and will be missing from the saved file.	დოკუმენტის ზოგი ნაწილი ვერ იკითხება და შენახულ ფაილში არ იქნება.
 	Save Anyway	მაინც შენახვა
 	The document changed while this confirmation was open. Save canceled.	დოკუმენტი შეიცვალა, სანამ ეს დადასტურება ღია იყო. შენახვა გაუქმდა.

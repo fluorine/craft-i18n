@@ -1150,6 +1150,7 @@
 	Largest Only	Le plus grand côté uniquement
 	Lasso Select	Sélection au lasso
 	Last Column	Dernière colonne
+	Last Modified	Dernière modification
 	Last Name	Nom
 	Last Record	Dernier enregistrement
 	Last, First; Last, First	Nom, Prénom ; Nom, Prénom
@@ -2723,6 +2724,11 @@ preview	Title	Titre
 @msg	a diagram holds at most {MAX_ITEMS} items	un diagramme contient au maximum {MAX_ITEMS} éléments
 @msg	unknown decorative text style `{id}`	style de texte décoratif inconnu `{id}`
 	select a shape or decorative text first	sélectionnez d’abord une forme ou du texte décoratif
+
+@id	age.nowShort	à l'instant
+@plural	{n} h ago|{n} h ago	il y a {n} h|il y a {n} h
+@plural	{n} min ago|{n} min ago	il y a {n} min|il y a {n} min
+
 	Some parts of this document could not be read and will be missing from the saved file.	Certaines parties de ce document n'ont pas pu être lues et seront absentes du fichier enregistré.
 @plural	Also {n} additional part was omitted.|Also {n} additional parts were omitted.	{n} autre partie a aussi été omise.|{n} autres parties ont aussi été omises.
 	Save Anyway	Enregistrer quand même

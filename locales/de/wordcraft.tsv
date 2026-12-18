@@ -946,6 +946,7 @@
 	Largest Only	Nur größte Seite
 	Lasso Select	Lasso-Auswahl
 	Last Column	Letzte Spalte
+	Last Modified	Zuletzt geändert
 	Last Name	Nachname
 	Last Record	Letzter Datensatz
 	Last, First; Last, First	Nachname, Vorname; Nachname, Vorname
@@ -2285,6 +2286,11 @@
 @msg	a diagram holds at most {MAX_ITEMS} items	ein Schema enthält höchstens {MAX_ITEMS} Elemente
 @msg	unknown decorative text style `{id}`	unbekannte Formatvorlage für dekorativen Text `{id}`
 	select a shape or decorative text first	zuerst eine Form oder dekorativen Text auswählen
+
+@id	age.nowShort	gerade eben
+@plural	{n} h ago|{n} h ago	vor {n} Std.|vor {n} Std.
+@plural	{n} min ago|{n} min ago	vor {n} Min.|vor {n} Min.
+
 	Some parts of this document could not be read and will be missing from the saved file.	Einige Teile dieses Dokuments konnten nicht gelesen werden und fehlen in der gespeicherten Datei.
 @plural	Also {n} additional part was omitted.|Also {n} additional parts were omitted.	Außerdem wurde {n} weiterer Teil ausgelassen.|Außerdem wurden {n} weitere Teile ausgelassen.
 	Save Anyway	Trotzdem speichern
